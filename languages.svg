@@ -134,40 +134,40 @@ div.ellipsis {
 <span class="progress">
 <span style="
   background-color: #3178c6; 
-  width: 46.759%;
+  width: 47.039%;
 " class="progress-item"></span><span style="
   background-color: #DA5B0B; 
-  width: 19.953%;
+  width: 19.756%;
 " class="progress-item"></span><span style="
   background-color: #f1e05a; 
-  width: 18.864%;
+  width: 18.745%;
 " class="progress-item"></span><span style="
   background-color: #e34c26; 
-  width: 7.565%;
+  width: 7.522%;
 " class="progress-item"></span><span style="
   background-color: #3572A5; 
-  width: 4.008%;
+  width: 4.103%;
 " class="progress-item"></span><span style="
   background-color: #663399; 
-  width: 2.114%;
+  width: 2.093%;
 " class="progress-item"></span><span style="
   background-color: #b07219; 
-  width: 0.471%;
+  width: 0.466%;
 " class="progress-item"></span><span style="
   background-color: #89e051; 
-  width: 0.127%;
+  width: 0.130%;
 " class="progress-item"></span><span style="
   background-color: #355570; 
-  width: 0.103%;
+  width: 0.102%;
 " class="progress-item"></span><span style="
   background-color: #336790; 
   width: 0.014%;
 " class="progress-item"></span><span style="
-  background-color: #478CBF; 
-  width: 0.011%;
-" class="progress-item"></span><span style="
   background-color: #012456; 
-  width: 0.006%;
+  width: 0.012%;
+" class="progress-item"></span><span style="
+  background-color: #478CBF; 
+  width: 0.010%;
 " class="progress-item"></span><span style="
   background-color: #7355dd; 
   width: 0.003%;
@@ -194,7 +194,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">TypeScript</span>
-  <span class="percent">46.76%</span>
+  <span class="percent">47.04%</span>
 </li>
 <li style="animation-delay: 300ms;">
   <svg 
@@ -210,7 +210,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">Jupyter Notebook</span>
-  <span class="percent">19.95%</span>
+  <span class="percent">19.76%</span>
 </li>
 <li style="animation-delay: 450ms;">
   <svg 
@@ -226,7 +226,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">JavaScript</span>
-  <span class="percent">18.86%</span>
+  <span class="percent">18.75%</span>
 </li>
 <li style="animation-delay: 600ms;">
   <svg 
@@ -242,7 +242,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">HTML</span>
-  <span class="percent">7.56%</span>
+  <span class="percent">7.52%</span>
 </li>
 <li style="animation-delay: 750ms;">
   <svg 
@@ -258,7 +258,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">Python</span>
-  <span class="percent">4.01%</span>
+  <span class="percent">4.10%</span>
 </li>
 <li style="animation-delay: 900ms;">
   <svg 
@@ -274,7 +274,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">CSS</span>
-  <span class="percent">2.11%</span>
+  <span class="percent">2.09%</span>
 </li>
 <li style="animation-delay: 1050ms;">
   <svg 
@@ -344,22 +344,6 @@ div.ellipsis {
   <svg 
       xmlns="http://www.w3.org/2000/svg" 
       class="octicon"
-      style="fill: #478CBF;" 
-      viewBox="0 0 16 16" 
-      version="1.1" 
-      width="16" 
-      height="16"
-  ><path 
-      fill-rule="evenodd" 
-      d="M8 4a4 4 0 100 8 4 4 0 000-8z"
-  ></path></svg>
-  <span class="lang">GDShader</span>
-  <span class="percent">0.01%</span>
-</li>
-<li style="animation-delay: 1800ms;">
-  <svg 
-      xmlns="http://www.w3.org/2000/svg" 
-      class="octicon"
       style="fill: #012456;" 
       viewBox="0 0 16 16" 
       version="1.1" 
@@ -370,6 +354,22 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">PowerShell</span>
+  <span class="percent">0.01%</span>
+</li>
+<li style="animation-delay: 1800ms;">
+  <svg 
+      xmlns="http://www.w3.org/2000/svg" 
+      class="octicon"
+      style="fill: #478CBF;" 
+      viewBox="0 0 16 16" 
+      version="1.1" 
+      width="16" 
+      height="16"
+  ><path 
+      fill-rule="evenodd" 
+      d="M8 4a4 4 0 100 8 4 4 0 000-8z"
+  ></path></svg>
+  <span class="lang">GDShader</span>
   <span class="percent">0.01%</span>
 </li>
 <li style="animation-delay: 1950ms;">
